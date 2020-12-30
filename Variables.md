@@ -1,4 +1,4 @@
-### Variables.  These can be set or recalled in your sketch
+### These can be set or recalled in your sketch
 
 - **LeftCount**: Int, total number of pokes on the left nosepoke, initializes to 0 
 - **leftInterval**: Int, duration of the last left nosepoke in ms
