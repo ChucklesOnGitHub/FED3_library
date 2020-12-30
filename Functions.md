@@ -10,7 +10,7 @@
 - **ClearJam()**: Causes FED3 pellet disk to make a full rotation backwards and forwards, stopping this movement if a pellet is detected
 - **Timeout(seconds)**: Starts a timeout period, length controlled by **seconds**.  Duration of timeout counts down on FED3 screen. 
 ```c
-Example: Timeout(10) will make FED unresponsive for 10 seconds when called.
+Example: fed3.Timeout(10) will make FED unresponsive for 10 seconds when called.
 ```
 
 > Audio and Neopixel functions
@@ -22,7 +22,7 @@ Example: Timeout(10) will make FED unresponsive for 10 seconds when called.
 > FED3 output port
 - **BNC(delay, number)**: Send **number** of pulses of length **delay** from the BNC output port. 
 ```c
-Example: BNC(20, 5) will send five 20ms pulses from the port. 
+Example: fed3.BNC(20, 5) will send five 20ms pulses from the port. 
 ```
 
 > Display functions
