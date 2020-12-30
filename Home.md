@@ -1,5 +1,3 @@
-## [FED3 library](https://github.com/KravitzLabDevices/FED3_library) documentation
-
 ## To install the FED3 library:
 1. Search for the FED3 libary in the Arduino library manager and install the latest version.
 ![FED3 library manager](https://github.com/KravitzLabDevices/FED3/blob/main/photos/FED3librarymanager.png)
