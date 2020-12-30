@@ -22,7 +22,7 @@ Example: fed3.Timeout(10); //make FED unresponsive for 10 seconds when called
 > FED3 output port
 - **BNC(delay, number)**: Send **number** of pulses of length **delay** from the BNC output port. 
 ```c
-Example: fed3.BNC(20, 5); // send five 20ms pulses from the BNC port
+Example: fed3.BNC(20, 5); //send five 20ms pulses from the BNC port
 ```
 
 > Display functions
