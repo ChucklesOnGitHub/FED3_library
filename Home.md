@@ -4,24 +4,33 @@ The goal of this library is to abstract most of the housekeeping functions of [F
 ## Installation instructions
 ### 1. Install the [Arduino](www.arduino.cc) IDE.
 
-### 2. Install the FED3 library from the Arduino IDE <br>
+### 2. Add the Adafruit Feather M0 board definitions.
+To allow the Arduino IDE to flash the FED3, go to File>Preferences and paste the following link into the field for Additional boards.<p>
+`https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`<p>
+![Arduino Preferences](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/Preferences.png)<p>
+Then click Tools>Board>Boards Manager and type "Arduino SAMD" in the search bar. Install this, it will take ~5 minutes. Then search for "Adafruit SAMD" and install this as well. 
+![Arduino Boards manager](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/SAMD.png)<p>
+
+See more details instructions on this step [here](https://learn.adafruit.com/adafruit-feather-m0-adalogger/using-with-arduino-ide).
+
+### 3. Install the FED3 library from the Arduino IDE <br>
 Search for the FED3 libary in the Arduino library manager and install the latest version.
 ![FED3 library manager](https://github.com/KravitzLabDevices/FED3/blob/main/photos/FED3librarymanager.png)
 
-### 3. Install dependency libraries in your Arduino libraries folder <br>
+### 4. Install dependency libraries in your Arduino libraries folder <br>
 Navigate to the FED3 library in your Arduino libraries folder (usually: `Documents\Arduino\libraries\FED3_library\`) and look in the \extras directory for the FED3_support_libraries.zip file. Unzip the contents of this folder.
 
 ![FED3 libraries](https://github.com/KravitzLabDevices/FED3/blob/main/photos/FED3_libraries.png)
 
 Copy the extracted libraries to `\Arduino\libraries\`.
 
-### 4. Set the real time clock (RTC) on the FED3. 
+### 5. Set the real time clock (RTC) on the FED3. 
 Open the "SetClock" example sketch in the Arduino IDE and flash this code to the FED3. You should see a message on the screen with the correct local time, indicating that the RTC was set correctly.<br>
 ![FED3 RTC](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/RTCscreen.jpg)
 
-### 5. Flash an example (ClassicFED3 is a good one to start with)
+### 6. Flash an example (ClassicFED3 is a good one to start with)
 Check out the example FED3 programs by clicking File > Examples > FED3 <br>
 ![FED3 examples](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/FED3example2.png)
 
-### 6. Start coding!
+### 7. Start coding!
 Check out the [functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions) and [variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables) of the FED3 library to start making custom programs.
