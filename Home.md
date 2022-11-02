@@ -15,7 +15,7 @@ See more details instructions on this step [here](https://learn.adafruit.com/ada
 
 ### 3. Install the FED3 library from the Arduino IDE <br>
 Search for the FED3 libary in the Arduino library manager and install the latest version.  <b>When it pops up asking about dependencies click "Install all"</b>
-![FED3 library manager](https://github.com/KravitzLabDevices/FED3/blob/main/photos/FED3librarymanager.png)
+![FED3 library manager](https://github.com/KravitzLabDevices/FED3/blob/main/photos/LibraryManager.png)
 
 ### 4. Set the real time clock (RTC) on the FED3. 
 Open the "SetClock" example sketch in the Arduino IDE and flash this code to the FED3. You should see a message on the screen with the correct local time, indicating that the RTC was set correctly.<br>
@@ -23,7 +23,7 @@ Open the "SetClock" example sketch in the Arduino IDE and flash this code to the
 
 ### 5. Flash an example (ClassicFED3 is a good one to start with)
 Check out the example FED3 programs by clicking File > Examples > FED3 <br>
-![FED3 examples](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/FED3example2.png)
+![FED3 examples](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/Examples.png)
 
 ### 6. Start coding!
 Check out the [functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions) and [variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables) of the FED3 library to start making custom programs.
