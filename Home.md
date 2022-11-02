@@ -14,7 +14,8 @@ Then click Tools>Board>Boards Manager and type "Arduino SAMD" in the search bar.
 See more details instructions on this step [here](https://learn.adafruit.com/adafruit-feather-m0-adalogger/using-with-arduino-ide).
 
 ### 3. Install the FED3 library from the Arduino IDE <br>
-Search for the FED3 libary in the Arduino library manager and install the latest version.  <b>When it pops up asking about dependencies click "Install all"</b>
+Search for the FED3 libary in the Arduino library manager and install the latest version.  <br> 
+### Important: When it pops up asking about dependencies click "Install all"<br>
 ![FED3 library manager](https://github.com/KravitzLabDevices/FED3/blob/main/photos/LibraryManager.png)
 
 ### 4. Set the real time clock (RTC) on the FED3. 
