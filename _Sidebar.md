@@ -24,3 +24,7 @@
 - [ProgressiveRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio)
 - [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
 - [RandomRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/RandomRatio)
+
+
+### 🧪 FED3 Publications
+- [2020](https://github.com/KravitzLabDevices/FED3_library/wiki/2020)
