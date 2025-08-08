@@ -1,25 +1,26 @@
 ## 📚 Navigation
 
 <details open>
-<summary><strong>FED3 Wiki Index</strong></summary>
+<summary><strong>Set up FED3</strong></summary>
 
 - 🔁 [1. Getting Started](https://github.com/KravitzLabDevices/FED3_library/wiki/1.-Getting-started)
-- 📊 [2. Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
-- ⚙️ [3. Functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions)
-- 🍽️ [4. Example Free-Feeding Scripts](https://github.com/KravitzLabDevices/FED3_library/wiki/4.-Example-Free-Feeding-Scripts)
-- 🔔 [5. Example Pavlovian Scripts](https://github.com/KravitzLabDevices/FED3_library/wiki/5.-Example-Pavlovian-scripts)
-- 🧮 [6. Example Fixed Ratio Scripts](https://github.com/KravitzLabDevices/FED3_library/wiki/6.-Example-Fixed-Ratio-scripts)
-- 🎥 [8. Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
-- 👩‍🔬 [9. Community Code](https://github.com/KravitzLabDevices/FED3_library/wiki/9.-Community-code!)
+- 🎥 [2. Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
 
 </details>
 
 <details>
-<summary><strong>Page Sections</strong></summary>
+<summary><strong>Program FED3</strong></summary>
 
-- [Free Feeding Overview](#free-feeding-overview)
-- [Code Walkthrough](#code-walkthrough)
-- [How to Use](#how-to-use)
-- [Data Output](#data-output)
+- 📊 [1. Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
+- ⚙️ [2. Functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions)
+
+</details>
+
+<details>
+<summary><strong>Behavioral Code</strong></summary>
+
+- 🍽️ [1. Free-Feeding](https://github.com/KravitzLabDevices/FED3_library/wiki/4.-Example-Free-Feeding-Scripts)
+- 🔔 [2. Pavlovian](https://github.com/KravitzLabDevices/FED3_library/wiki/5.-Example-Pavlovian-scripts)
+- 🧮 [3. Fixed Ratio](https://github.com/KravitzLabDevices/FED3_library/wiki/6.-Example-Fixed-Ratio-scripts)
 
 </details>
