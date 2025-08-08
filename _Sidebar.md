@@ -1,7 +1,7 @@
 ## 📚 Navigation
 
 ### 🔧 Set up FED3
-- 🔁 [Getting Started](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
+- 🔁 [Get Started](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
 - 🎥 [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
 
 ### 💻 Program FED3
