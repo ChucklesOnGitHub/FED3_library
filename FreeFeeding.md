@@ -20,6 +20,12 @@ fed3.Feed();          // Dispenses a pellet
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
 
+## Example data
+- add example data
+
+## Analysis notebook
+- add notebook link
+
 ## Full Code
 ```cpp
 /*
