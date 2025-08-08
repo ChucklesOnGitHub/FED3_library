@@ -27,4 +27,4 @@
 
 
 ### 🧪 FED3 Publications
-- [2020](https://github.com/KravitzLabDevices/FED3_library/wiki/2020)
+- [See who's citing FED3!](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
