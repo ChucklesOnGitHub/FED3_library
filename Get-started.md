@@ -52,25 +52,26 @@ FED3 runs on the **Adafruit M0 Adalogger**, so we need to install its board defi
 
 ---
 
-## 4️⃣ Install Required Libraries
+## 4️⃣ Install the required Libraries
 
 The FED3 code relies on several Arduino libraries. To install:
 
-1. Go to `Sketch > Include Library > Manage Libraries`
+1. Go to `Tools > Manage Libraries` in the Arduino IDE
 2. Search for the "FED3" library and install it.
+<img width="367" height="252" alt="{30EFB271-753B-4535-A84E-DB4029F7EB46}" src="https://github.com/user-attachments/assets/72e87aca-bb60-487a-b2a0-1cb303eef20f" />
+
 3. When the Arduino IDE prompts you to install dependency libraries, click yes to install them all
-> Alternatively, clone the entire [FED3_library repository](https://github.com/KravitzLabDevices/FED3_library) into your Arduino `libraries` folder.
 
 ---
 
 ## 5️⃣ Flash Code to FED3
 
 Once everything is installed:
+1. Click File > Examples > FED3 > Programs to view the Example Programs  
 
-1. Download or clone the FED3 firmware:
-   - GitHub: [https://github.com/KravitzLabDevices/FED3](https://github.com/KravitzLabDevices/FED3)
+2. Choose the example you want to flash
 
-2. Open a `.ino` sketch (e.g., `FR1.ino`) in the Arduino IDE by clicking File > Examples > FED3, and choosing the example you want to flash
+<img width="590" height="113" alt="{6518A309-AA2D-4042-A516-F4E9F07857EA}" src="https://github.com/user-attachments/assets/0da8b627-32f3-4927-aeb0-4324316854e0" />
 
 3. Select the board (Adalogger M0) and port again under `Tools`.
 
@@ -82,7 +83,7 @@ Once everything is installed:
 
 ## 6️⃣ Set the FED3 Clock (RTC)
 
-FED3 uses a PCF8523 real-time clock to timestamp data. Set it after uploading:
+FED3 uses a PCF8523 real-time clock to timestamp data. If the date or time is wrong you will need to reset it. 
 
 1. Open `File > Examples > FED3 > SetClock > SetClock
 <img width="529" height="66" alt="{1AC3194D-876D-4123-92C4-2084402F5F1E}" src="https://github.com/user-attachments/assets/ea50e109-11f7-4e4e-9f3a-eb909eaf64b1" />
