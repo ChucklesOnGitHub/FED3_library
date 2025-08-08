@@ -1,27 +1,15 @@
 ## Overview
-*Description of the `FreeFeeding` program. Fill this in based on experimental purpose.*
 
-## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
-
-## Code Highlights
-```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
-```
-
-## Usage
-1. Upload this sketch to your FED3 using Arduino IDE.
-2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+## Task overview
+- [ ] FED3 automatically dispenses a pellet
+- [ ] Whenever the pellet is removed by the mouse FED3 will dispense another one
+- [ ] An optional timeout period can be included after each pellet is taken
 
 ## Logging
-- Logs pellet events, poke activity, timeouts, and more depending on sketch.
+- Logs pellet events and pokes (even though pokes don't do anything)
 
 ## Example data
-- add example data
+- add link to example data
 
 ## Analysis notebook
 - add notebook link
