@@ -1,11 +1,11 @@
 
-# 🚀 Getting Started with FED3
+#  Getting Started with FED3
 
 Welcome to the **FED3 (Feeding Experimentation Device v3)** setup guide! This page walks you through everything you need to get started—from installing software to flashing your first experiment and using the device in the lab.
 
 ---
 
-## 📦 What You'll Need
+## What You'll Need
 
 - A FED3 device
 - USB Micro cable
@@ -18,7 +18,7 @@ Welcome to the **FED3 (Feeding Experimentation Device v3)** setup guide! This pa
 
 FED3 uses the **Arduino IDE** to upload code and interact with the device.
 
-### 🔧 Steps:
+###  Steps:
 1. Download the latest Arduino IDE from the official site: [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 2. Install it using the default options.
 3. Open Arduino after installation.
@@ -29,7 +29,7 @@ FED3 uses the **Arduino IDE** to upload code and interact with the device.
 
 FED3 runs on the **Adafruit M0 Adalogger**, so we need to install its board definitions.
 
-### 🛠️ Steps:
+###  Steps:
 1. In Arduino, go to `File > Preferences`
 2. Under **Additional Boards Manager URLs**, paste:
    ```
@@ -59,7 +59,7 @@ The FED3 code relies on several Arduino libraries. To install:
 1. Go to `Sketch > Include Library > Manage Libraries`
 2. Search for the "FED3" library and install it.
 3. When the Arduino IDE prompts you to install dependency libraries, click yes to install them all
-> 📦 Alternatively, clone the entire [FED3_library repository](https://github.com/KravitzLabDevices/FED3_library) into your Arduino `libraries` folder.
+> Alternatively, clone the entire [FED3_library repository](https://github.com/KravitzLabDevices/FED3_library) into your Arduino `libraries` folder.
 
 ---
 
@@ -95,25 +95,25 @@ FED3 uses a PCF8523 real-time clock to timestamp data. Set it after uploading:
 
 ## 7️⃣ Using FED3
 
-### 🔍 Basic Operation
+###  Basic Operation
 - FED3 stores data on a **microSD card** in `.CSV` format.
 - To start an experiment:
    - Power the device (USB or battery)
    - It will automatically begin running the uploaded sketch
 
-### 📁 Data Output
+###  Data Output
 - Each session logs to a new `.CSV` on the SD card
 - Open in Excel, R, or Python for analysis
 
 ---
 
-## 🛠️ Troubleshooting
+##  Troubleshooting
 
 Check out the [Troubleshooting page](https://github.com/KravitzLabDevices/FED3/wiki/Troubleshooting)
 
 ---
 
-## 📹 Video Tutorials
+##  Video Tutorials
 
 Check out this [YouTube Playlist](https://www.youtube.com/playlist?list=PLlCyvsXG4qubiAl2lny2o3Rz_I5fV7CUY) for setup and usage demonstrations.
 
@@ -121,7 +121,7 @@ Check out this [YouTube Playlist](https://www.youtube.com/playlist?list=PLlCyvsX
 
 ---
 
-## 🤝 Need Help?
+##  Need Help?
 
 - Open an issue on [GitHub](https://github.com/KravitzLabDevices/FED3/issues)  
-- Post to the [Google Group](groups.google.com/g/fedforum)
+- Post to the [Google Group](https://groups.google.com/g/fedforum)
