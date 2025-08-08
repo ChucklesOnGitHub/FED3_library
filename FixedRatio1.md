@@ -7,13 +7,6 @@
 - [ ] List key behavioral features.
 - [ ] Timeout? Reinforcement schedule? LED/tone cues?
 
-## Code Highlights
-```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
-```
-
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
@@ -21,6 +14,13 @@ fed3.Feed();          // Dispenses a pellet
 
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
+
+## Sample data
+- Add sample data to Github folder and link it
+
+## Analysis
+- Link to analysis notebook
+
 
 ## Full Code
 ```cpp
