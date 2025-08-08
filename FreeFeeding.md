@@ -1,9 +1,9 @@
 ## Overview
 
 ## Task overview
-- [ ] FED3 automatically dispenses a pellet
-- [ ] Whenever the pellet is removed by the mouse FED3 will dispense another one
-- [ ] An optional timeout period can be included after each pellet is taken
+- FED3 automatically dispenses a pellet
+- Whenever the pellet is removed by the mouse FED3 will dispense another one
+- An optional timeout period can be included after each pellet is taken
 
 ## Logging
 - Logs pellet events and pokes (even though pokes don't do anything)
