@@ -11,19 +11,22 @@
 ### 🧪 Behavioral Code
 - [FreeFeeding](https://github.com/KravitzLabDevices/FED3_library/wiki/FreeFeeding)
 - [Bandit](https://github.com/KravitzLabDevices/FED3_library/wiki/Bandit)
-- [ClassicFED3](https://github.com/KravitzLabDevices/FED3_library/wiki/ClassicFED3)
 - [ClosedEconomy_PR1](https://github.com/KravitzLabDevices/FED3_library/wiki/ClosedEconomy_PR1)
 - [Dispenser](https://github.com/KravitzLabDevices/FED3_library/wiki/Dispenser)
 - [Extinction](https://github.com/KravitzLabDevices/FED3_library/wiki/Extinction)
 - [FixedRatio1](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1)
 - [FR_Customizable](https://github.com/KravitzLabDevices/FED3_library/wiki/FR_Customizable)
-- [MenuExample](https://github.com/KravitzLabDevices/FED3_library/wiki/MenuExample)
 - [Optogenetic_Self_Stim](https://github.com/KravitzLabDevices/FED3_library/wiki/Optogenetic_Self_Stim)
 - [Pavlovian](https://github.com/KravitzLabDevices/FED3_library/wiki/Pavlovian)
 - [ProbReversalTask](https://github.com/KravitzLabDevices/FED3_library/wiki/ProbReversalTask)
 - [ProgressiveRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio)
-- [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
 - [RandomRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/RandomRatio)
+
+### Menus
+- [ClassicFED3](https://github.com/KravitzLabDevices/FED3_library/wiki/ClassicFED3)
+- [MenuExample](https://github.com/KravitzLabDevices/FED3_library/wiki/MenuExample)
+- [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
+
 
 
 ### 🧪 FED3 Publications
