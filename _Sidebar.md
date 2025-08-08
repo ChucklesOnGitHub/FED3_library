@@ -1,4 +1,4 @@
-## 📚 Navigation
+## 📚 FED3
 
 <details open>
 <summary><strong>Set up FED3</strong></summary>
