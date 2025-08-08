@@ -1,14 +1,14 @@
-## 📚 Navigation
+## Navigation
 
 ### 🔧 Set up FED3
 -  [Get Started](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
 -  [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
 
-### 💻 Program FED3
+### Program FED3
 -  [Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
 -  [Functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions)  
 
-### 🧪 Behavioral Code
+### Behavioral Code
 - [FreeFeeding](https://github.com/KravitzLabDevices/FED3_library/wiki/FreeFeeding)
 - [Bandit](https://github.com/KravitzLabDevices/FED3_library/wiki/Bandit)
 - [ClosedEconomy_PR1](https://github.com/KravitzLabDevices/FED3_library/wiki/ClosedEconomy_PR1)
@@ -29,5 +29,5 @@
 
 
 
-### 🧪 FED3 Publications
+### FED3 Publications
 - [See who's citing FED3!](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
