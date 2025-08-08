@@ -16,7 +16,7 @@
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
 
 ## Sample data
-- Add sample data to Github folder and link it
+- [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
 
 ## Analysis
 - Link to analysis notebook
