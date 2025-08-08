@@ -1,5 +1,3 @@
-# FreeFeeding
-
 ## Overview
 *Description of the `FreeFeeding` program. Fill this in based on experimental purpose.*
 
