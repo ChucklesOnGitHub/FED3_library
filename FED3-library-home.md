@@ -1,2 +1,1 @@
-## This is the FED3 library 
 The goal of this library is to abstract most of the housekeeping functions of [FED3](https://github.com/KravitzLabDevices/FED3) smart pellet dispensing device behind the scenes and let the user focus on writing the behavioral control. See the [Wiki](https://github.com/KravitzLabDevices/FED3_library/wiki) for documentation on how to use the library.   This library is in development, please report bugs using Issues. 
