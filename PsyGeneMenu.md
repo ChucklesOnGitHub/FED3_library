@@ -4,8 +4,8 @@
 *Description of the `PsyGeneMenu` program. Fill this in based on experimental purpose.*  
 The Psygene menu is an optimized 2 week protocol (8 nights in cages) that wallows mice to go through 4 different tasks to asses different aspects of food intake and meal patterning, learning and motivation.   
 
-# **Psygene Menu**  
-**Bandit 100_0  **  
+### **Psygene Menu**  
+**Bandit 100_0**  
 Two-armed bandit task with fixed probabilities:   
 High-probability port: 100% pellet delivery.  
 Low-probability port: 0% pellet delivery.  
