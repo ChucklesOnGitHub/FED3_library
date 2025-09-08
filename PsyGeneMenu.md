@@ -1,30 +1,30 @@
 # PsyGeneMenu
 
 ## Overview
-*Description of the `PsyGeneMenu` program. Fill this in based on experimental purpose.*
-The Psygene menu is an optimized 2 week protocol (8 nights in cages) that wallows mice to go through 4 different tasks to asses different aspects of food intake and meal patterning, learning and motivation. 
+*Description of the `PsyGeneMenu` program. Fill this in based on experimental purpose.*  
+The Psygene menu is an optimized 2 week protocol (8 nights in cages) that wallows mice to go through 4 different tasks to asses different aspects of food intake and meal patterning, learning and motivation.   
 
-Psygene Menu
-Bandit 100_0
-Two-armed bandit task with fixed probabilities:
-High-probability port: 100% pellet delivery.
-Low-probability port: 0% pellet delivery.
-High-probability port switches every 20 pellets.
-Incorrect poke results in a 10 second timeout with tone.
+**Psygene Menu  **
+Bandit 100_0  
+Two-armed bandit task with fixed probabilities:   
+High-probability port: 100% pellet delivery.  
+Low-probability port: 0% pellet delivery.  
+High-probability port switches every 20 pellets.  
+Incorrect poke results in a 10 second timeout with tone.  
 
-Bandit 80_20
-Two-armed bandit task with variable probabilities:
-High-probability port: 80% pellet delivery.
-Low-probability port: 20% pellet delivery.
-High-probability port switches every 20 pellets.
-Incorrect poke results in a 10 second timeout with tone.
+**Bandit 80_20**  
+Two-armed bandit task with variable probabilities:  
+High-probability port: 80% pellet delivery.  
+Low-probability port: 20% pellet delivery.  
+High-probability port switches every 20 pellets.  
+Incorrect poke results in a 10 second timeout with tone.  
 
-Fixed Ratio 1 (FR1)
-One left poke = one pellet dispensed.
+**Fixed Ratio 1 (FR1)**  
+One left poke = one pellet dispensed.  
 
-Progressive Ratio 1 (PR1)
-Pellet requirement increases by 1 for each successive reward (1 poke → 1 pellet, 2 pokes → 1 pellet, etc.).
-If no poke is made for 30 minutes, the ratio resets to 1:1.
+**Progressive Ratio 1 (PR1)**  
+Pellet requirement increases by 1 for each successive reward (1 poke → 1 pellet, 2 pokes → 1 pellet, etc.).  
+If no poke is made for 30 minutes, the ratio resets to 1:1.  
 
 ## Key Features
 - [ ] List key behavioral features.
