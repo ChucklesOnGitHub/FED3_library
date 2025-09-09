@@ -1,19 +1,22 @@
 # FixedRatio1
 
 ## Overview
-*Description of the `FixedRatio1` program. Fill this in based on experimental purpose.*
+One left poke on either side causes one pellet to be dispensed. 
+This poke to pellet ratio can be changed depending on experimental needs.
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- Tracking food intake
+- Patterning Meal schedules and length
+
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+3. Modify poke to pellet ratio as needed for your experiment.
 
 ## Logging
-- Logs pellet events, poke activity, timeouts, and more depending on sketch.
+Header Example for what is being logged by device.
+<img width="1622" height="46" alt="FR1 Headers" src="https://github.com/user-attachments/assets/47ae5af1-e1be-43da-af70-7e9b913f2769" />
 
 ## Sample data
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
