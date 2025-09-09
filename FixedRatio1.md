@@ -22,7 +22,7 @@ Header Example for what is being logged by device.
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
 
 ## Analysis
-- [Link to analysis notebook] (https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5)
+- [Link to analysis notebook](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5)
 
 
 ## Full Code
