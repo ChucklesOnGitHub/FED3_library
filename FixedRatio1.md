@@ -1,18 +1,18 @@
-# FixedRatio1
+# Fixed Ratio 1 (FR1)
 
 ## Overview
-One left poke on either side causes one pellet to be dispensed. 
-This poke to pellet ratio can be changed depending on experimental needs.
+The `FR1` program implements a fixed ratio schedule where a single left poke results in the delivery of one pellet. This simple schedule is often used for training or baseline food intake measurement. The ratio can be modified as needed for experimental purposes.
 
 ## Key Features
-- Tracking food intake
-- Patterning Meal schedules and length
-
+- **One left poke = one pellet dispensed.**
+- Tracks total food intake.
+- Allows analysis of meal schedules, bout structure, and intake patterns.
+- Flexible poke-to-pellet ratio (modifiable in the sketch).
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
-2. Observe behavior and log file output.
-3. Modify poke to pellet ratio as needed for your experiment.
+2. Observe behavior and review the log file output.
+3. Modify the poke-to-pellet ratio if different reinforcement contingencies are required.
 
 ## Logging
 Header Example for what is being logged by device.
@@ -21,7 +21,7 @@ Header Example for what is being logged by device.
 <img width="801" height="22" alt="FR1 Header 2" src="https://github.com/user-attachments/assets/4f397173-bce3-443b-8d24-baf4f732f216" />
 
 Data Logged:                          
-MM:DD:YYYY hh:mm:ss (Datetime), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, FR, Event, Active_Poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
+MM:DD:YYYY hh:mm:ss (**Datetime**), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, FR, Event, Active_Poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
 
 ## Sample data
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
