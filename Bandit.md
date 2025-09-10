@@ -33,7 +33,7 @@ Header Example for what is being logged by device.
 <img width="825" height="23" alt="Bandit header 2" src="https://github.com/user-attachments/assets/1e5ff342-fbfe-4fb9-809a-fa488cfad2de" />
 
 Data Logged:             
-MM:DD:YYYY, Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, PelletsToSwitch, Prob_left, Prob_right, Event, High_prob_poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
+MM:DD:YYYY hh:mm:ss (**Datetime**), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, PelletsToSwitch, Prob_left, Prob_right, Event, High_prob_poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
 
 ## Full Code
 ```cpp
