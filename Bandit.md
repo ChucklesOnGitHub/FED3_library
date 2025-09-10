@@ -1,11 +1,14 @@
 # Bandit
 
 ## Overview
-*Description of the `Bandit` program. Fill this in based on experimental purpose.*
+The `Bandit` program implements a two-armed bandit task with fixed reward probabilities. It is designed to assess decision-making under probabilistic reinforcement and measure learning.
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- Two ports: one **High-probability port** and one **Low-probability port**.
+- **High-probability port switches** sides every 20 pellets.
+- **Incorrect poke** triggers a 10-second timeout accompanied by a tone.
+- Reinforcement schedule: fixed probabilities assigned to each port.
+
 
 ## Code Highlights
 ```cpp
