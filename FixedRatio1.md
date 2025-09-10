@@ -16,8 +16,11 @@ This poke to pellet ratio can be changed depending on experimental needs.
 
 ## Logging
 Header Example for what is being logged by device.
-<img width="1443" height="23" alt="FR1 Headers" src="https://github.com/user-attachments/assets/bd1cd351-1498-4f78-9491-4a7ce0e2bf26" />
-Data Logged
+
+<img width="650" height="22" alt="FR1 Header 1" src="https://github.com/user-attachments/assets/89cecb2e-3e12-4bb5-83a7-e80ead960d0a" />
+<img width="801" height="22" alt="FR1 Header 2" src="https://github.com/user-attachments/assets/4f397173-bce3-443b-8d24-baf4f732f216" />
+
+Data Logged:                          
 MM:DD:YYYY hh:mm:ss (Datetime), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, FR, Event, Active_Poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
 
 ## Sample data
