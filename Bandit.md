@@ -26,7 +26,14 @@ fed3.Feed();          // Dispenses a pellet
 - [Sample Bandit Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/Bandit)
 
 ## Logging
-- Logs pellet events, poke activity, timeouts, and more depending on sketch.
+## Logging
+Header Example for what is being logged by device.
+
+<img width="838" height="22" alt="Bandit header 1" src="https://github.com/user-attachments/assets/94f0286d-380a-4fc2-8755-3771521cfc84" />
+<img width="825" height="23" alt="Bandit header 2" src="https://github.com/user-attachments/assets/1e5ff342-fbfe-4fb9-809a-fa488cfad2de" />
+
+Data Logged:             
+MM:DD:YYYY, Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, PelletsToSwitch, Prob_left, Prob_right, Event, High_prob_poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
 
 ## Full Code
 ```cpp
