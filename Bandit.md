@@ -9,7 +9,6 @@ The `Bandit` program implements a two-armed bandit task with fixed reward probab
 - **Incorrect poke** triggers a 10-second timeout accompanied by a tone.
 - Reinforcement schedule: fixed probabilities assigned to each port.
 
-
 ## Code Highlights
 ```cpp
 // Add key snippet(s) here. Example:
@@ -20,7 +19,11 @@ fed3.Feed();          // Dispenses a pellet
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+3. Modify high and low probability variables as needed for your experiment.
+- Examples of probabilities which are used, 100-0 and 80-20
+
+## Sample data
+- [Sample Bandit Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/Bandit)
 
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
