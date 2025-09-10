@@ -17,6 +17,7 @@ This poke to pellet ratio can be changed depending on experimental needs.
 ## Logging
 Header Example for what is being logged by device.
 <img width="1622" height="46" alt="FR1 Headers" src="https://github.com/user-attachments/assets/47ae5af1-e1be-43da-af70-7e9b913f2769" />
+MM:DD:YYYY hh:mm:ss (Datetime), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, FR, Event, Active_Poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
 
 ## Sample data
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
