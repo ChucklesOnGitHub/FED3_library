@@ -24,6 +24,9 @@ fed3.Feed();          // Dispenses a pellet
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
 
+## Sample data
+- [Sample PR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/PR1)
+
 ## Full Code
 ```cpp
 /*
