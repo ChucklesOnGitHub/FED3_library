@@ -14,7 +14,7 @@ The `Bandit` program implements a two-armed bandit task with fixed reward probab
 // Add key snippet(s) here. Example:
 fed3.run();           // Runs background updates
 fed3.Feed();          // Dispenses a pellet
-<img width="251" height="321" alt="image" src="https://github.com/user-attachments/assets/3e639687-2a56-4f4d-83ee-7ad9d4a92479" />
+
 
 ```
 
