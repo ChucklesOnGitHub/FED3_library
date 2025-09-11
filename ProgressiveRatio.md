@@ -1,11 +1,13 @@
 # ProgressiveRatio
 
 ## Overview
-*Description of the `ProgressiveRatio` program. Fill this in based on experimental purpose.*
+The `ProgressiveRatio` (PR1) program implements a progressive ratio reinforcement schedule. With each successive reward, the number of pokes required increases by one (e.g., 1 poke → 1 pellet, 2 pokes → 1 pellet, 3 pokes → 1 pellet, etc.). If no poke is made for 30 minutes, the ratio resets back to 1:1. This task is commonly used to measure **motivation** and **cost tolerance** in effort-based behavior.
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- **Progressive reinforcement schedule**: each successive reward requires one additional poke.
+- **Reset rule**: ratio resets to 1:1 if no poke is made within 30 minutes.
+- Tracks motivation to work for food rewards.
+- Assesses cost tolerance and breakpoint in operant responding.
 
 ## Code Highlights
 ```cpp
@@ -17,7 +19,7 @@ fed3.Feed();          // Dispenses a pellet
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+3. Adjust timeout duration or ratio progression rules if different contingencies are desired.
 
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
