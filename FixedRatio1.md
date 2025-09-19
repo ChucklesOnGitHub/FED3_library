@@ -1,13 +1,24 @@
 # Fixed Ratio 1 (FR1)
 
 ## Overview
-The `FR1` program implements a fixed ratio schedule where a single left poke results in the delivery of one pellet. This simple schedule is often used for training or baseline food intake measurement. The ratio can be modified as needed for experimental purposes.
+The Fixed Ratio (FR) schedule was first described in Schedules of Reinforcement by Ferster and Skinner (1957) as one of the earliest and most reliable methods for studying the relationship between response output and reinforcement. In an FR task, an animal must complete a fixed number of operant responses (e.g., a nosepoke) to obtain each reward, with the ratio remaining constant across opportunities. In a FED-based closed economy design, the device is continuously available in the home cage, and animals earn food exclusively through task performance rather than through discrete daily sessions. This arrangement eliminates the need for food restriction and allows long-timescale measurement of operant behavior in a naturalistic environment.
 
-## Key Features
+## Theory
+Performance under FR schedules reflects both response vigor and the animal’s tolerance for repetitive effort. A hallmark behavioral feature is the pause–run pattern: animals pause after reinforcement before initiating a rapid run of responses until the next reinforcer is earned. Dopaminergic transmission in neural circuits is central for sustaining these response sequences. Stimulants that enhance dopamine release increase response rates, whereas dopamine antagonists or lesions reduce responding, typically by extending pause durations or slowing run rates. Thus, FR performance provides a stable measure of reinforcement efficacy and motor output, though it is less sensitive to subtle motivational shifts.
+
+## Considerations
+- **Continuous availability:** Because the FED is present in the cage, there are no discrete session boundaries; instead, responding is distributed across the day–night cycle.
+- **Reinforcement cues:** Clear signals (light, tone, or vibration) should differentiate between active responses, inactive responses, and pellet delivery to maintain operant contingencies.
+- **Ratio size selection:** Low FR requirements (e.g., FR1-FR5) support steady pellet access and are useful for maintaining body weight, whereas higher FRs increase effort demands and can reduce intake if requirements exceed the animal’s capacity.
+- **Sustained access and welfare:** Because all food is earned through the task, ratio sizes must be calibrated so that animals can reliably maintain body weight without excessive effort. Monitoring intake and weight over days is essential.
+
+## Key FR1 Features
 - **One left poke = one pellet dispensed.**
 - Tracks total food intake.
 - Allows analysis of meal schedules, bout structure, and intake patterns.
 - Flexible poke-to-pellet ratio (modifiable in the sketch).
+- Response rate (responses per unit time, often analyzed across circadian phases).
+- Temporal patterns of responding, which can reveal adaptation to the fixed ratio requirement across days.
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
@@ -21,7 +32,22 @@ Header Example for what is being logged by device.
 <img width="801" height="22" alt="FR1 Header 2" src="https://github.com/user-attachments/assets/4f397173-bce3-443b-8d24-baf4f732f216" />
 
 Data Logged:                          
-MM:DD:YYYY hh:mm:ss (**Datetime**), Library_Version, Session_type, Device_Number, Battery_Voltage, Motor_Turns, FR, Event, Active_Poke, Left_Poke_Count, Right_Poke_Count, Pellet_Count, Block_Pellet_Count, Retrieval_Time, InterPelletInterval, Poke_Time
+MM:DD:YYYY hh:mm:ss: Datetime, and time of day
+Library_Version: Version of the Fed3 Arduino Library
+Session_type: Type of task
+Device_Number: Device number set in the `DeviceNumber` Excel file
+Battery_Voltage: Battery charge
+Motor_Turns: Turns of the motor per pellet dispense 
+FR: Type of FR"X"
+Event: Left or Right poke, with or without pellet
+Active_Poke: Which side is the "Active" reward poke
+Left_Poke_Count: Number of Left pokes 
+Right_Poke_Count: Number of Right pokes
+Pellet_Count: Number of pellets dispensed 
+Block_Pellet_Count, 
+\Retrieval_Time, 
+InterPelletInterval, 
+Poke_Time
 
 ## Sample data
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
@@ -66,3 +92,4 @@ void loop() {
 }
 
 ```
+> 
