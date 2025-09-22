@@ -1,23 +1,71 @@
-# ProbReversalTask
+# Probabilistic Reversal Task
 
-## Overview
-*Description of the `ProbReversalTask` program. Fill this in based on experimental purpose.*
+The Probabilistic Reversal Task configures FED3 to deliver food pellets based on probabilistic reward schedules that **switch sides after a set number of trials**. One port is designated as the “high-probability” port (e.g., 80%), while the other is the “low-probability” port (20%). After a block of trials, the contingencies reverse, requiring the animal to update its behavior. This task combines features of **probabilistic choice** and **reversal learning**, making it conceptually similar to the [*two-armed bandit task*.](https://github.com/KravitzLabDevices/FED3_library/wiki/FR_Customizable)
+
+## Theory
+Probabilistic reversal learning tasks are widely used to study **cognitive flexibility** and **decision-making under uncertainty**. The animal must learn that one port is more likely to deliver food, but because reinforcement is probabilistic, even the “best” choice sometimes fails. After a set number of trials, the contingencies reverse, and animals must adapt by shifting their responding to the new high-probability port.  
+
+This design is closely related to the **two-armed bandit task**, which also requires animals to balance **exploration** (sampling both options) against **exploitation** (sticking with the more rewarding port). The key difference is that in reversal tasks, the high- and low-probability assignments switch after a fixed number of trials, whereas in many bandit tasks the probabilities may drift gradually or remain stationary. Both paradigms are used to measure reinforcement learning, flexibility, and the neural circuits that mediate adaptive behavior (Robbins, 2007; Bari & Robbins, 2013).
+
+## Considerations
+- **Probability setting**: Default is 80% vs. 20%, adjustable with the `probability` variable.  
+- **Reversal schedule**: Controlled by `trialsToSwitch`; after this many trials, the high/low assignments swap sides.  
+- **Timeouts**: After each poke, a short timeout (`trialTimeout`) can be enforced to space trials.  
+- **Randomness**: Because outcomes are probabilistic, animals must sample multiple times to detect contingencies.  
+- **Analysis**: Win-stay/lose-shift patterns, latency to switch after reversal, and bias are common metrics.  
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- Two operant ports with **probabilistic reward delivery**.  
+- **High-probability side** (default 80%) vs. **low-probability side** (20%).  
+- After a fixed number of trials, **probabilities reverse**.  
+- Cues (tone + lights) on reward, error tones on nonreward.  
+- Logs all pokes and outcomes for detailed analysis.  
+- Similar to the **two-armed bandit task**, but with fixed block reversals instead of drifting probabilities.  
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+int probability = 80;                  // Probability of reward on high-value side
+int trialsToSwitch = 10;               // Number of trials before reversal
+int counter = 1;                       // Trial counter
+int trialTimeout = 5;                  // Timeout after each poke (seconds)
+
+if (counter <= trialsToSwitch) 
+  fed3.activePoke = 1;                 // Left = high-probability
+if (counter > trialsToSwitch) 
+  fed3.activePoke = 0;                 // Right = high-probability
+
+// Case 1: Left is high-probability, poke left
+if (fed3.activePoke == 1 && fed3.Left) {
+  fed3.logLeftPoke();                  
+  if (random(100) < probability) {     // ~80% chance reward
+    fed3.ConditionedStimulus();        
+    fed3.Feed();                       
+  } else {
+    fed3.Tone(4000, 200);              // Error tone on nonreward
+  }
+  counter++;                           
+  fed3.Timeout(trialTimeout);          
+}
+
+// Case 4: Right is high-probability, poke right
+if (fed3.activePoke == 0 && fed3.Right) {
+  fed3.logRightPoke();
+  if (random(100) < probability) {     // ~80% chance reward
+    fed3.ConditionedStimulus();
+    fed3.Feed();
+  } else {
+    fed3.Tone(4000, 200);
+  }
+  counter++;
+  fed3.Timeout(trialTimeout);
+}
+
 ```
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+3. Modify probabilities of both side as needed for your experiment.
 
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
