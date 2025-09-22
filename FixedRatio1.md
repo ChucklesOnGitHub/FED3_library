@@ -32,22 +32,22 @@ Header Example for what is being logged by device.
 <img width="801" height="22" alt="FR1 Header 2" src="https://github.com/user-attachments/assets/4f397173-bce3-443b-8d24-baf4f732f216" />
 
 Data Logged:                          
-MM:DD:YYYY hh:mm:ss: Datetime, and time of day
-Library_Version: Version of the Fed3 Arduino Library
-Session_type: Type of task
-Device_Number: Device number set in the `DeviceNumber` Excel file
-Battery_Voltage: Battery charge
-Motor_Turns: Turns of the motor per pellet dispense 
-FR: Type of FR"X"
-Event: Left or Right poke, with or without pellet
-Active_Poke: Which side is the "Active" reward poke
-Left_Poke_Count: Number of Left pokes 
-Right_Poke_Count: Number of Right pokes
-Pellet_Count: Number of pellets dispensed 
-Block_Pellet_Count, 
-Retrieval_Time, 
-InterPelletInterval, 
-Poke_Time
+* MM:DD:YYYY hh:mm:ss: Datetime, and time of day
+* Library_Version: Version of the Fed3 Arduino Library
+* Session_type: Type of task
+* Device_Number: Device number set in the `DeviceNumber` Excel file
+* Battery_Voltage: Battery charge
+* Motor_Turns: Turns of the motor per pellet dispense 
+* FR: Type of FR"X"
+* Event: Left or Right poke, with or without pellet
+* Active_Poke: Which side is the "Active" reward poke
+* Left_Poke_Count: Number of Left pokes 
+* Right_Poke_Count: Number of Right pokes
+* Pellet_Count: Number of pellets dispensed 
+* Block_Pellet_Count, 
+* Retrieval_Time, 
+* InterPelletInterval, 
+* Poke_Time
 
 ## Sample data
 - [Sample FR1 Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/FR1)
