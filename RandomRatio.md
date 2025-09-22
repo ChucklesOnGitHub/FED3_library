@@ -119,3 +119,5 @@ void loop() {
 }
 
 ```
+## References
+- Ferster, C. B., & Skinner, B. F. (1957). *Schedules of Reinforcement*. Appleton-Century-Crofts.  
