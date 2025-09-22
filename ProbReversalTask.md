@@ -1,5 +1,6 @@
 # Probabilistic Reversal Task
 
+## Overview
 The Probabilistic Reversal Task configures FED3 to deliver food pellets based on probabilistic reward schedules that **switch sides after a set number of trials**. One port is designated as the “high-probability” port (e.g., 80%), while the other is the “low-probability” port (20%). After a block of trials, the contingencies reverse, requiring the animal to update its behavior. This task combines features of **probabilistic choice** and **reversal learning**, making it conceptually similar to the [*two-armed bandit task*.](https://github.com/KravitzLabDevices/FED3_library/wiki/FR_Customizable)
 
 ## Theory
