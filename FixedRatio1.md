@@ -19,6 +19,7 @@ Performance under FR schedules reflects both response vigor and the animal’s t
 - Flexible poke-to-pellet ratio (modifiable in the sketch).
 - Response rate (responses per unit time, often analyzed across circadian phases).
 - Temporal patterns of responding, which can reveal adaptation to the fixed ratio requirement across days.
+- For customizing the FR pellet to task ratio go to [FR Customizable](https://github.com/KravitzLabDevices/FED3_library/wiki/FR_Customizable)
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
