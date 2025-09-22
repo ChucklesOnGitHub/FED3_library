@@ -1,5 +1,6 @@
 # Extinction
 
+## Overview
 The Extinction program configures FED3 to **log pokes without delivering pellets or cues**. Animals may continue to perform operant responses (left or right pokes), but these no longer result in reinforcement. This paradigm is commonly used to study how behavior changes when reinforcement is withheld, providing a direct measure of persistence, extinction curves, and residual side biases.
 
 ## Theory
