@@ -1,18 +1,30 @@
 # ClassicFED3
 
 ## Overview
-*Description of the `ClassicFED3` program. Fill this in based on experimental purpose.*
+# Classic FED3 Script
 
-## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+The **Classic FED3** program creates the FED3 menuing system. It allows users to select between multiple behavioral tasks without re-uploading different sketches. Each task is defined by a mode number (`fed3.FEDmode`) and can be switched directly from the device menu.
 
-## Code Highlights
-```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
-```
+## Available Modes
+
+| Mode | Task Name | Description |
+|------|-----------|-------------|
+| 0    | [Free Feeding](https://github.com/KravitzLabDevices/FED3_library/wiki/FreeFeeding) | Pellets delivered automatically every 5s; pokes ignored. |
+| 1    | [FR1](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1) | One active poke delivers one pellet (Fixed Ratio 1). |
+| 2    | [FR3](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1) | Three active pokes required for one pellet (Fixed Ratio 3). |
+| 3    | [FR5](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1) | Five active pokes required for one pellet (Fixed Ratio 5). |
+| 4    | [Progressive Ratio](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio) | Poke requirement increases progressively after each reward. |
+| 5    | [Extinction](https://github.com/KravitzLabDevices/FED3_library/wiki/Extinction) | Pokes are logged but no pellets delivered; conditioned stimulus still occurs. |
+| 6    | [Light Tracking FR1](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1) | Nosepoke light indicates active port; one poke delivers pellet, then side randomizes. |
+| 7    | [FR1 (Reversed)](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1) | Same as FR1, but the **right poke** is the active side. |
+| 8    | [PR (Reversed)](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio) | Same as PR, but the **right poke** is the active side. |
+| 9    | [Optogenetic Stimulation](https://github.com/KravitzLabDevices/FED3_library/wiki/Optogenetic_Self_Stim) | Left poke delivers conditioned stimulus + 20 Hz TTL pulse train (1s). |
+| 10   | [Optogenetic Stimulation (R)](https://github.com/KravitzLabDevices/FED3_library/wiki/Optogenetic_Self_Stim) | Same as Mode 9, but the **right poke** is the active side. |
+| 11   | [Timed Free Feeding](https://github.com/KravitzLabDevices/FED3_library/wiki/FreeFeeding) | Pellets delivered automatically within a user-defined time window. |
+
+## Summary
+The Classic FED3 script provides a **menu-driven interface** for selecting among multiple behavioral tasks, including fixed ratio, progressive ratio, extinction, Pavlovian-inspired designs, and optogenetic stimulation. It is useful for running a variety of experiments from a single program.
+
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
