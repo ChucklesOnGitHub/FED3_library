@@ -1,13 +1,31 @@
-# Bandit
+# Two-Armed Bandit
 
 ## Overview
-The `Bandit` program implements a two-armed bandit task with fixed reward probabilities. It is designed to assess decision-making under probabilistic reinforcement and measure learning.
+The two-armed bandit paradigm was first formalized by Robbins (1952) as a mathematical framework for sequential decision-making under uncertainty. The problem was framed through the metaphor of a gambler faced with multiple slot machines (“one-armed bandits”), each with an unknown probability of payout, who must balance exploration of lesser-known options against exploitation of the most rewarding one. This framework was soon adapted into psychology experiments to study reinforcement-driven choice, and later into animal operant tasks where subjects select between two responses, each associated with probabilistic reward delivery. In neuroscience, the task has become a central tool for studying reinforcement learning (Sutton & Barto, 1998) and the neural computations supporting flexible decision-making (Daw et al., 2006). In a FED-based closed economy design, the two-armed bandit can be continuously available in the home cage, allowing animals to earn all food through probabilistic choices and enabling long-timescale, naturalistic measurement of reinforcement learning. with fixed reward probabilities. It is designed to assess decision-making under probabilistic reinforcement and measure learning.
+
+## Theory
+Performance on the two-armed bandit reflects integration of reinforcement history, probabilistic outcome tracking, and the ability to flexibly adapt when contingencies shift. Central to this process is dopaminergic prediction error signaling: unexpected rewards generate positive errors that reinforce chosen actions, while unexpected omissions generate negative errors that weaken choice tendencies. Striatal circuits encode value estimates of each option, while prefrontal regions support exploration–exploitation balance and adaptive switching. Pharmacological manipulations of dopamine transmission bias these dynamics dopamine-enhancing drugs favor exploitation of high-value options, while antagonists or lesions increase perseveration or random choice. Thus, the bandit task provides a sensitive assay of reinforcement learning and cognitive flexibility.
+
+## Considerations
+- **Reward probability structure:** Can be stationary (fixed reward probabilities) or dynamic (probabilities change across blocks) depending on the learning process under study.
+
+- **Feedback cues:** Clear sensory cues (e.g., lights or tones) should signal both the chosen port and reward outcome to maintain contingency learning.
+
+- **Exploration–exploitation balance:** Reward schedules must be tuned to prevent trivial biases while still encouraging meaningful exploration.
+
+- **Closed economy context**: Continuous access requires probability calibration so that animals reliably maintain body weight while engaging in choice behavior.
+
+- **Analysis opportunities:** Beyond raw choice rates, analyses include win-stay/lose-shift patterns, learning curves, and reinforcement learning model fits (e.g., learning rate, exploration parameters).
+
 
 ## Key Features
-- Two ports: one **High-probability port** and one **Low-probability port**.
-- **High-probability port switches** sides every 20 pellets.
-- **Incorrect poke** triggers a 10-second timeout accompanied by a tone.
-- Reinforcement schedule: fixed probabilities assigned to each port.
+- Two operant options, each linked to independent probabilistic reward schedules.
+Example: one port delivers a pellet with 80% probability, the other with 20%.
+- Includes the ability to swap port probabilities after a certain number of rewards are earned, probing flexibility and adaptation.
+- Captures choice preference and reinforcement learning strategies.
+- Sensitive to dopaminergic and prefrontal manipulations of decision-making.
+- Enables long-term, naturalistic measurement when implemented in a closed economy.
+- Supports computational modeling of learning dynamics, including value updating and pre-reversal accuracy.
 
 ## Code Highlights
 ```cpp
@@ -23,11 +41,12 @@ fed3.Feed();          // Dispenses a pellet
 2. Observe behavior and log file output.
 3. Modify high and low probability variables as needed for your experiment.
 - Examples of probabilities which are used, 100-0 and 80-20
+4. Modify how many pellets to switch probability ports as needed
+- Typical usage is 20 pellets then switch
 
 ## Sample data
 - [Sample Bandit Data](https://github.com/KravitzLabDevices/FED3_library/tree/main/extras/sampleData/Bandit)
 
-## Logging
 ## Logging
 Header Example for what is being logged by device.
 
@@ -149,3 +168,10 @@ void loop() {
 }
 
 ```
+## References
+
+Robbins, H. (1952). Some aspects of the sequential design of experiments. _Bulletin of the American Mathematical Society_, 58(5), 527–535.
+
+Sutton, R. S., & Barto, A. G. (1998). _Reinforcement Learning: An Introduction. MIT Press._
+
+Daw, N. D., O’Doherty, J. P., Dayan, P., Seymour, B., & Dolan, R. J. (2006). Cortical substrates for exploratory decisions in humans. _Nature_, 441(7095), 876–879.
