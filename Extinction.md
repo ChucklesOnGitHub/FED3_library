@@ -9,9 +9,7 @@
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+
 ```
 
 ## Usage
