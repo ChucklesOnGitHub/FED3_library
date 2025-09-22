@@ -71,3 +71,7 @@ void loop() {
 }
 
 ```
+## References
+Rescorla, R. A., & Wagner, A. R. (1972). A theory of Pavlovian conditioning. In *Classical Conditioning II* (pp. 64–99). Appleton-Century-Crofts.  
+
+Myers, K. M., & Davis, M. (2002). Behavioral and neural analysis of extinction. *Neuron*, 36(4), 567–584.  
