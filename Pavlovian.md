@@ -1,5 +1,6 @@
 # Pavlovian
 
+## Overview
 The Pavlovian Pellet Drop program configures FED3 to deliver a **conditioned stimulus (light + tone)**, wait a fixed interval, and then drop a pellet. After the pellet is removed, the program enforces a timeout before repeating. This implements a classical conditioning paradigm, where the cue predicts food independent of operant behavior.
 
 ## Theory
