@@ -34,7 +34,7 @@ fed3.Feed();          // Dispenses a pellet
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
+3. Modify FR number as needed for your experiment.
 
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
