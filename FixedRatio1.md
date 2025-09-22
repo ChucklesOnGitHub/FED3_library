@@ -1,10 +1,10 @@
 # Fixed Ratio 1 (FR1)
 
 ## Overview
-The Fixed Ratio (FR) schedule was first described in Schedules of Reinforcement by Ferster and Skinner (1957) as one of the earliest and most reliable methods for studying the relationship between response output and reinforcement. In an FR task, an animal must complete a fixed number of operant responses (e.g., a nosepoke) to obtain each reward, with the ratio remaining constant across opportunities. In a FED-based closed economy design, the device is continuously available in the home cage, and animals earn food exclusively through task performance rather than through discrete daily sessions. This arrangement eliminates the need for food restriction and allows long-timescale measurement of operant behavior in a naturalistic environment.
+The Fixed Ratio (FR) schedule was first described in _Schedules of Reinforcement_ by Ferster and Skinner (1957) as one of the earliest and most reliable methods for studying the relationship between response output and reinforcement. In an FR task, an animal must complete a fixed number of operant responses (e.g., a nosepoke) to obtain each reward, with the ratio remaining constant across opportunities. In a FED-based closed economy design, the device is continuously available in the home cage, and animals earn food exclusively through task performance rather than through discrete daily sessions. This arrangement eliminates the need for food restriction and allows long-timescale measurement of operant behavior in a naturalistic environment.
 
 ## Theory
-Performance under FR schedules reflects both response vigor and the animal’s tolerance for repetitive effort. A hallmark behavioral feature is the pause–run pattern: animals pause after reinforcement before initiating a rapid run of responses until the next reinforcer is earned. Dopaminergic transmission in neural circuits is central for sustaining these response sequences. Stimulants that enhance dopamine release increase response rates, whereas dopamine antagonists or lesions reduce responding, typically by extending pause durations or slowing run rates. Thus, FR performance provides a stable measure of reinforcement efficacy and motor output, though it is less sensitive to subtle motivational shifts.
+Performance under FR schedules reflects both response vigor and the animal’s tolerance for repetitive effort. A hallmark behavioral feature is the pause–run pattern: animals pause after reinforcement before initiating a rapid run of responses until the next reinforcer is earned. Dopaminergic transmission in neural circuits is central for sustaining these response sequences (Aberman et al., 1998). Stimulants that enhance dopamine release increase response rates, whereas dopamine antagonists or lesions reduce responding, typically by extending pause durations or slowing run rates. Thus, FR performance provides a stable measure of reinforcement efficacy and motor output, though it is less sensitive to subtle motivational shifts.
 
 ## Considerations
 - **Continuous availability:** Because the FED is present in the cage, there are no discrete session boundaries; instead, responding is distributed across the day–night cycle.
@@ -93,3 +93,8 @@ void loop() {
 
 ```
 > 
+References
+
+Ferster, C. B., & Skinner, B. F. (1957). _Schedules of Reinforcement_. Appleton-Century-Crofts.
+
+Aberman, J. E., Ward, S. J., & Salamone, J. D. (1998). Effects of dopamine antagonists on feeding and operant behavior: Behavioral specificity, arousal, and anhedonia. _Psychopharmacology_, 138(1), 51–60.
