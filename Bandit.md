@@ -54,22 +54,22 @@ Header Example for what is being logged by device.
 <img width="825" height="23" alt="Bandit header 2" src="https://github.com/user-attachments/assets/1e5ff342-fbfe-4fb9-809a-fa488cfad2de" />
 
 Data Logged:                          
-MM:DD:YYYY hh:mm:ss: Datetime, and time of day
-Library_Version: Version of the Fed3 Arduino Library
-Session_type: Type of task
-Device_Number: Device number set in the `DeviceNumber` Excel file
-Battery_Voltage: Battery charge
-Motor_Turns: Turns of the motor per pellet dispense 
-Pelletstoswitch: How many pellets left before a probability switch
-Event: Left or Right poke, with or without pellet
-High_prob_poke: Which side is the "High Probability" reward poke
-Left_Poke_Count: Number of Left pokes 
-Right_Poke_Count: Number of Right pokes
-Pellet_Count: Number of pellets dispensed 
-Block_Pellet_Count: Number of pellets in a "block", in this case the number of pellets before a switch happens 
-Retrieval_Time: Time it takes the animal to retrieve pellet after dispensation (ms)
-InterPelletInterval: Time between pellets (s)
-Poke_Time: Time the animal is touching the sensor (ms)
+* MM:DD:YYYY hh:mm:ss: Datetime, and time of day
+* Library_Version: Version of the Fed3 Arduino Library
+* Session_type: Type of task
+* Device_Number: Device number set in the `DeviceNumber` Excel file
+* Battery_Voltage: Battery charge
+* Motor_Turns: Turns of the motor per pellet dispense 
+* Pelletstoswitch: How many pellets left before a probability switch
+* Event: Left or Right poke, with or without pellet
+* High_prob_poke: Which side is the "High Probability" reward poke
+* Left_Poke_Count: Number of Left pokes 
+* Right_Poke_Count: Number of Right pokes
+* Pellet_Count: Number of pellets dispensed 
+* Block_Pellet_Count: Number of pellets in a "block", in this case the number of pellets before a switch happens 
+* Retrieval_Time: Time it takes the animal to retrieve pellet after dispensation (ms)
+* InterPelletInterval: Time between pellets (s)
+* Poke_Time: Time the animal is touching the sensor (ms)
 ## Full Code
 ```cpp
 
