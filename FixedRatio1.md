@@ -45,7 +45,7 @@ Left_Poke_Count: Number of Left pokes
 Right_Poke_Count: Number of Right pokes
 Pellet_Count: Number of pellets dispensed 
 Block_Pellet_Count, 
-\Retrieval_Time, 
+Retrieval_Time, 
 InterPelletInterval, 
 Poke_Time
 
