@@ -1,19 +1,37 @@
 # Dispenser
 
 ## Overview
-*Description of the `Dispenser` program. Fill this in based on experimental purpose.*
+The Basic Pellet Dispenser program configures FED3 to act as a simple feeder that delivers a pellet whenever a **HIGH pulse is detected on the BNC input port.** Unlike fixed ratio or progressive ratio tasks, there is no requirement for operant responding; instead, reinforcement is triggered externally by another device or signal. This makes FED3 usable as a standalone pellet dispenser or as part of integrated experimental setups, where pellet delivery is synchronized with external events such as neural recordings, stimulus presentations, or other behavioral hardware. FED3 logs the **timestamp of pellet removal**, ensuring accurate intake records even in externally controlled contexts.
+
+## Theory
+This mode is not an operant conditioning schedule but rather a **triggered delivery system.** By accepting external TTL signals, FED3 can be incorporated into larger experimental frameworks in which reinforcement is tied to events outside of the animal’s direct responses. Because FED3 enforces that no new pellet is dispensed until the previous pellet is removed, it prevents clogging and ensures accurate food delivery logging. Researchers can therefore use FED3 both as a reliable feeder and as a synchronized reinforcement module within multi-device experiments.
+
+## Considerations
+- **External control**: Pellet delivery depends entirely on pulses sent to the BNC input from another device.  
+ 
+- **Single-pellet enforcement**: FED3 will not dispense another pellet until the prior one has been removed. 
+ 
+- **Sleep mode disabled**: To ensure continuous readiness, the device does not enter low-power sleep.  
+
+- **Display**: Poke indicators are disabled on the OLED screen, since pokes are not used in this program.  
+
+- **Logging**: Only pellet removals are timestamped and recorded; no operant data are collected.  
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- External TTL pulse to BNC port → pellet delivery.  
+- Paired with **conditioned stimulus** (light + tone) before each pellet.  
+- Logs pellet removal times to SD card.  
+- No operant responses required.  
+- Integrates FED3 into larger behavioral or electrophysiology setups as a synchronized feeder.  
 
-## Code Highlights
+## Core Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+fed3.ReadBNC(true);            // Read BNC input
+if (fed3.BNCinput) {           
+  fed3.ConditionedStimulus();  // Tone + lights
+  fed3.Feed();                 // Dispense pellet
+}
 ```
-
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
