@@ -81,3 +81,9 @@ void loop() {
 }
 
 ```
+## References
+ Olds, J., & Milner, P. (1954). Positive reinforcement by electrical brain stimulation. *Journal of Comparative and Physiological Psychology*, 47(6), 419–427.  
+
+ Witten, I. B., & Deisseroth, K. (2011). Optogenetics: 10 years of microbial opsins. *Nature Neuroscience*, 14(9), 115–123.  
+
+ Steinberg, E. E., et al. (2014). Positive reinforcement by dopamine neurons requires D1 and D2 receptor activation. *PLoS One*, 9(4), e94771.  
