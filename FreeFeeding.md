@@ -1,6 +1,6 @@
-## Overview
-
 # Free Feeding
+
+## Overview
 
 The Free Feeding program configures FED3 to automatically dispense pellets on a timed interval, without requiring any operant responses from the animal. This mode allows animals to consume food freely, while FED3 logs pellet removal timestamps. It is commonly used for acclimation, baseline feeding measurements, and welfare monitoring.
 
