@@ -1,7 +1,4 @@
-# ClassicFED3
-
-## Overview
-# Classic FED3 Script
+# Classic FED3
 
 The **Classic FED3** program creates the FED3 menuing system. It allows users to select between multiple behavioral tasks without re-uploading different sketches. Each task is defined by a mode number (`fed3.FEDmode`) and can be switched directly from the device menu.
 
