@@ -26,9 +26,16 @@ As the ratio requirement increases, performance shifts from simple reinforcement
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+int FR = 6;                      // Set fixed ratio requirement
+bool LeftActive = false;         // false = Right poke active, true = Left poke active
+
+fed3.FR = FR;                    // Log/display FR value
+fed3.activePoke = 0;             // Update active poke metadata if Right is active
+
+fed3.logRightPoke();             // Log Right poke
+fed3.logLeftPoke();              // Log Left poke
+
+fed3.Feed();                     // Deliver pellet
 ```
 
 ## Usage
