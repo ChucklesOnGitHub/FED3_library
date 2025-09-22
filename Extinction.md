@@ -1,15 +1,32 @@
 # Extinction
 
-## Overview
-*Description of the `Extinction` program. Fill this in based on experimental purpose.*
+The Extinction program configures FED3 to **log pokes without delivering pellets or cues**. Animals may continue to perform operant responses (left or right pokes), but these no longer result in reinforcement. This paradigm is commonly used to study how behavior changes when reinforcement is withheld, providing a direct measure of persistence, extinction curves, and residual side biases.
+
+## Theory
+In operant conditioning, extinction occurs when a previously reinforced behavior is no longer followed by reinforcement. Although the behavior may persist for some time, responding typically decreases as the animal learns that the contingency has changed. This schedule allows experimenters to quantify **how quickly responding declines**, revealing information about learning, motivation, and behavioral flexibility. FED3 ensures that **all pokes are logged with timestamps**, even though no reinforcement is delivered.
+
+## Considerations
+- **No reinforcement**: Pokes are detected and logged, but no pellets are dispensed and no cues are given.  
+- **Extinction curves**: Data can be analyzed as the rate of responding over time, showing how quickly behavior declines.  
+- **Persistence**: Extinction sessions reveal how long animals will continue to poke in the absence of reinforcement.  
+- **Bias**: Left vs. right poke counts are logged, allowing tracking of side preferences even without reward.  
+- **Baseline requirement**: Animals should first be trained on a reinforced schedule (e.g., FR1) before extinction testing.  
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- Logs left and right pokes with timestamps.  
+- No pellets are dispensed.  
+- No conditioned stimulus (tone/lights) is presented.  
+- Useful for studying extinction learning, persistence, and side biases.  
 
 ## Code Highlights
 ```cpp
+if (fed3.Left) {
+  fed3.logLeftPoke();    // Log left poke only
+}
 
+if (fed3.Right) {
+  fed3.logRightPoke();   // Log right poke only
+}
 ```
 
 ## Usage
