@@ -1,11 +1,28 @@
 # FR_Customizable
 
 ## Overview
-*Description of the `FR_Customizable` program. Fill this in based on experimental purpose.*
+While FR1 requires one response for each reward, the protocol is highly customizable, allowing experimenters to increase the number of required responses (e.g., FR2, FR5, FR10) depending on the behavioral questions being addressed. In FED-based closed economy designs, these custom schedules can be implemented continuously in the home cage, with animals earning food solely through operant performance. This flexibility enables detailed study of reinforcement processes across a wide range of effort demands.
+
+## Theory
+As the ratio requirement increases, performance shifts from simple reinforcement tracking to a more effort-dependent behavior. At low ratios (e.g., FR1–FR2), animals display steady responding and reliable food intake. At higher ratios, characteristic pause–run patterns emerge: after reinforcement, animals show longer pauses before initiating a burst of rapid responses to meet the growing requirement. Increasing ratio size taxes both motivation and motor persistence, providing a window into reinforcement efficacy and effort tolerance. Dopaminergic signaling in striatal and frontal circuits is critical for sustaining these response sequences (Aberman et al., 1998). Stimulants that enhance dopamine release can increase run rates and reduce pause durations, whereas dopamine antagonists tend to lengthen pauses and lower response output.
+
+## Considerations 
+* Customizable ratio size: The FR requirement can be set to any level, making the task adaptable for probing reinforcement efficacy across effort demands.
+
+* Behavioral sensitivity: Low FR schedules (FR1–FR2) ensure steady access to food and are well-suited for intake monitoring, while higher FR schedules increase effort demands and can reveal motivational differences.
+
+* Pause–run dynamics: Longer pauses and slower run rates typically emerge as the FR requirement increases.
+
+* Welfare concerns: When FR requirements are too high, animals may not maintain adequate intake; careful monitoring of weight and food consumption is essential.
+
+* Closed economy adaptation: Continuous access requires balancing ratio size to maintain both scientific sensitivity and animal welfare.
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+* Customizable ratio: Any fixed number of responses can be set per pellet.
+* FR1 (baseline): One response = one pellet; tracks total intake and meal patterns.
+* Higher FRs (e.g., FR5, FR10): Require sustained bursts of responses, reveal tolerance for repetitive effort, and test motivational drive.
+* Response patterns: Pause–run behavior becomes more pronounced as FR increases.
+* Flexible design: Useful for studying motor output, reinforcement efficacy, and motivational shifts across effort demands.
 
 ## Code Highlights
 ```cpp
