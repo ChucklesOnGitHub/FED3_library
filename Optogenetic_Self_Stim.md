@@ -1,4 +1,4 @@
-# Optogenetic Self-Stimulation (FR1)
+# Optogenetic Self-Stimulation
 
 The Optogenetic Self-Stimulation program configures FED3 to deliver an optogenetic stimulation train when the **active poke (left port)** is triggered. This design parallels an FR1 schedule: one poke results in one reinforcement. Instead of a food pellet, the reinforcement is a **1-second train of TTL pulses** sent to the BNC output, typically controlling an external light source (e.g., laser or LED driver). The **inactive poke (right port)** is logged but does not deliver stimulation. Each stimulation event is labeled and logged to the SD card for analysis.
 
