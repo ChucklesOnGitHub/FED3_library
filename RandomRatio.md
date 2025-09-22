@@ -1,24 +1,64 @@
-# RandomRatio
+# Random Ratio
 
-## Overview
-*Description of the `RandomRatio` program. Fill this in based on experimental purpose.*
+The Random Ratio (RR) program configures FED3 to deliver a pellet after a **randomly determined number of active pokes**. Instead of a fixed requirement (e.g., FR1 or FR5), the ratio requirement changes unpredictably after each reward. In this example, the number of pokes required is randomized between 1 and 10. The inactive port logs pokes but does not deliver reinforcement.
+
+## Theory
+Random ratio schedules are a type of **variable ratio reinforcement** in which rewards are delivered after an unpredictable number of responses. Unlike fixed ratio schedules, animals cannot predict exactly how many pokes are required. This produces **steady and persistent responding**, a hallmark feature of variable-ratio tasks (Ferster & Skinner, 1957). Such schedules are often compared to real-world reinforcement conditions like gambling, where payoff probability is uncertain but strongly motivating.  
+
+In operant research, RR tasks are used to study **reinforcement strength, motivation, and persistence under uncertainty**. They are closely related to variable ratio (VR) schedules in traditional behavioral analysis.
+
+## Considerations
+- **Randomization range**: By default, ratio requirements vary between 1–10 pokes; this range can be adjusted.  
+- **Logging**: Each new random ratio is saved for analysis.  
+- **Active vs. inactive ports**: Only the left port is reinforced. Right pokes are logged but unrewarded.  
+- **Response patterns**: Animals typically show high, steady rates of responding under RR schedules.  
+- **Analysis**: Useful metrics include mean response rate, distribution of inter-pellet intervals, and comparison to fixed-ratio performance.  
 
 ## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+- Randomly changing ratio requirements (default 1–10 pokes).  
+- Each earned pellet resets the requirement to a new random number.  
+- Left poke = active, pellet delivery possible.  
+- Right poke = inactive, logged but unrewarded.  
+- Logs current ratio requirement for each reward event.  
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+int FR = random(1, 11);                  // Start with random ratio between 1–10
+
+void setup() {
+  randomSeed(analogRead(0));             // Seed random number generator
+  fed3.begin();                          // Initialize FED3
+  fed3.FR = FR;                          // Log/display starting ratio
+}
+
+void loop() {
+  fed3.run();                            // Keep FED3 hardware updated
+
+  // Left poke (active)
+  if (fed3.Left) {
+    fed3.Click();                        // Feedback click
+    fed3.logLeftPoke();                  // Log left poke
+    if (fed3.LeftCount % FR == 0) {      // If requirement met
+      fed3.ConditionedStimulus();        // Tone + lights
+      fed3.Feed();                       // Deliver pellet
+      FR = random(1, 11);                // New random ratio (1–10)
+      fed3.FR = FR;                      // Log/display new ratio
+    }
+  }
+
+  // Right poke (inactive)
+  if (fed3.Right) {
+    fed3.logRightPoke();                 // Log right poke
+    fed3.Click();                        // Feedback click only
+  }
+}
+
 ```
 
 ## Usage
 1. Upload this sketch to your FED3 using Arduino IDE.
 2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
-
+3. Modify Ratio Range as needed for your experiment.
 ## Logging
 - Logs pellet events, poke activity, timeouts, and more depending on sketch.
 
