@@ -98,6 +98,6 @@ void loop() {
 }
 
 ```
-** Reference
+## Reference
 
 Hodos, W. (1961). Progressive ratio as a measure of reward strength. _Science_, 134(3483), 943–944.
