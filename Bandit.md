@@ -27,6 +27,9 @@ Example: one port delivers a pellet with 80% probability, the other with 20%.
 - Enables long-term, naturalistic measurement when implemented in a closed economy.
 - Supports computational modeling of learning dynamics, including value updating and pre-reversal accuracy.
 
+## Analysis Notebook
+[Bandit Notebook](https://colab.research.google.com/drive/1kUuvJLDUEJvFAcLqx1yDUmicSQFLdu7D?usp=sharing)
+
 ## Code Highlights
 ```cpp
 // Add key snippet(s) here. Example:
