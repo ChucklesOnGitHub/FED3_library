@@ -29,9 +29,48 @@ PR performance reflects both the reinforcing efficacy of the reward and the subj
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+// ---- FED3 Progressive Ratio Task ----
+#include <FED3.h>
+
+int poke_num = 0;                         // Number of pokes since last reward
+int pokes_required = 1;                   // Pokes needed for next pellet (progresses)
+String sketch = "ProgRat";                // Task identifier for log files
+FED3 fed3(sketch);                        // Initialize FED3 object
+
+void setup() {
+  fed3.begin();                           // Initialize FED3 hardware & SD logging
+}
+
+void loop() {
+  fed3.run();                             // Keep FED3 running and checking inputs
+
+  // --- Left poke behavior (active nose poke) ---
+  if (fed3.Left) {
+    fed3.logLeftPoke();                   // Log the poke to SD card
+    poke_num++;                           // Increment poke count for current ratio
+
+    if (poke_num == pokes_required) {     // Check if requirement met
+      fed3.ConditionedStimulus();         // Cue: lights + tone
+      fed3.Feed();                        // Deliver pellet
+
+      // Update next ratio requirement (Richardson & Roberts, 1996 formula)
+      pokes_required = round((5 * exp((fed3.PelletCount + 1) * 0.2)) - 5);
+      fed3.FR = pokes_required;           // Store ratio value for log consistency
+
+      poke_num = 0;                       // Reset poke counter for next reward
+      fed3.Left = false;                  // Clear poke flag
+    } 
+    else {
+      fed3.Click();                       // Feedback click if requirement not yet met
+    }
+  }
+
+  // --- Right poke (inactive control) ---
+  if (fed3.Right) {
+    fed3.logRightPoke();                  // Log right pokes separately
+  }
+}
+       // Dispenses a pellet
 ```
 
 ## Usage
