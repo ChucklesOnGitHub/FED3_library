@@ -31,10 +31,56 @@ Example: one port delivers a pellet with 80% probability, the other with 20%.
 
 ## Code Highlights
 ```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
+String sketch = "Bandit";                 // Task identifier in log files
+FED3 fed3(sketch);                        // Initialize FED3 object
+int pellet_counter = 0;                   // Counts rewarded pellets in current block
+int probs[2] = {80, 20};                  // Reward probability options (complementary)
 
+void setup() {
+  fed3.begin();                           // Initialize FED3 hardware & SD card
+  fed3.pelletsToSwitch = 30;              // Switch block after 30 rewarded pellets
+  fed3.prob_left = 80;                    // Start: left = 80%, right = 20%
+  fed3.prob_right = 20;
+  fed3.allowBlockRepeat = false;          // Prevent repeating same block twice
+}
+
+void loop() {
+  fed3.run();                             // Keep FED3 running & logging
+
+  // --- Switch probabilities after block completes ---
+  if (pellet_counter == fed3.pelletsToSwitch) {
+    pellet_counter = 0;                   // Reset counter
+    int new_prob = probs[random(0,2)];    // Pick 80 or 20 at random
+    while (!fed3.allowBlockRepeat && new_prob == fed3.prob_left)
+      new_prob = probs[random(0,2)];      // Avoid repeating last block
+    fed3.prob_left = new_prob;            // Update left probability
+    fed3.prob_right = 100 - new_prob;     // Right side complements left
+  }
+
+  // --- Left poke behavior ---
+  if (fed3.Left) {
+    fed3.logLeftPoke();                   // Log the left poke
+    if (random(100) < fed3.prob_left) {   // Rewarded with prob_left chance
+      fed3.ConditionedStimulus();         // Play lights/tone
+      fed3.Feed();                        // Deliver pellet
+      pellet_counter++;                   // Increment reward count
+    } else {
+      fed3.Timeout(10, true, true);       // 10s timeout + white noise
+    }
+  }
+
+  // --- Right poke behavior (same as left) ---
+  if (fed3.Right) {
+    fed3.logRightPoke();                  // Log the right poke
+    if (random(100) < fed3.prob_right) {  // Rewarded with prob_right chance
+      fed3.ConditionedStimulus();         // Lights/tone cue
+      fed3.Feed();                        // Deliver pellet
+      pellet_counter++;                   // Add to block count
+    } else {
+      fed3.Timeout(10, true, true);       // Timeout if not rewarded
+    }
+  }
+}
 
 ```
 
