@@ -27,6 +27,7 @@
 > - [MenuExample](https://github.com/KravitzLabDevices/FED3_library/wiki/MenuExample)
 > - [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
 
+### 📈[FED3Viz](https://github.com/KravitzLabDevices/FED3/wiki/Python-FED3_viz-analysis-package)
 
 ### 📢 [FED3 Publications](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
 
