@@ -35,3 +35,5 @@
 ### 📢 [FED3 Publications](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
 
 ### 🎨 [FED3 Artwork](https://github.com/KravitzLabDevices/FED3/wiki/Artwork)
+
+### 😵‍💫 [FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)
