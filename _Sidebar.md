@@ -28,8 +28,6 @@
 > - [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
 
 
-### 📢 FED3 Publications
-> - [See who's citing FED3!](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
+### 📢 [FED3 Publications](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
 
-### 🎨 FED3 Artwork (free to use)
-> - [FED3 Artwork](https://github.com/KravitzLabDevices/FED3/wiki/Artwork)
+### 🎨 [FED3 Artwork](https://github.com/KravitzLabDevices/FED3/wiki/Artwork)
