@@ -28,9 +28,7 @@
 > - [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
 
 ### 🍔 Diet nutritional information  
-> - [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/5053.pdf)  
 > - [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
-> - [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
 ### 📈 [FED3Viz Analysis software](https://github.com/KravitzLabDevices/FED3/wiki/Python-FED3_viz-analysis-package)
 
