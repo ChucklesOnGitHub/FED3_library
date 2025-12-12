@@ -1,20 +1,14 @@
 ## Navigation
 
-### 🔧 Set up FED3
-[Get Started](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
+### 🔧 Get started with FED3
+> -  [Set up your computer](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
 > -  [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
-> -  [3D Printing FED3](url)
 
 ### 🎮 Program FED3
--  [Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
--  [Functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions)  
+> -  [Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
+> -  [Functions](https://github.com/KravitzLabDevices/FED3_library/wiki/3.-Functions)  
 
-### 📝 Menus
-- [ClassicFED3](https://github.com/KravitzLabDevices/FED3_library/wiki/ClassicFED3)
-- [MenuExample](https://github.com/KravitzLabDevices/FED3_library/wiki/MenuExample)
-- [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
-
-> ### 🐁 Behavioral Code
+### 🐁 Behavioral Code
 > - [FreeFeeding](https://github.com/KravitzLabDevices/FED3_library/wiki/FreeFeeding)
 > - [Bandit](https://github.com/KravitzLabDevices/FED3_library/wiki/Bandit)
 > - [ClosedEconomy_PR1](https://github.com/KravitzLabDevices/FED3_library/wiki/ClosedEconomy_PR1)
@@ -28,6 +22,11 @@
 > - [ProgressiveRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio)
 > - [RandomRatio](https://github.com/KravitzLabDevices/FED3_library/wiki/RandomRatio)
 
+### 📝 Example menus (switch between programs without reflashing FED3)
+> - [ClassicFED3](https://github.com/KravitzLabDevices/FED3_library/wiki/ClassicFED3)
+> - [MenuExample](https://github.com/KravitzLabDevices/FED3_library/wiki/MenuExample)
+> - [PsyGeneMenu](https://github.com/KravitzLabDevices/FED3_library/wiki/PsyGeneMenu)
+
 
 ### 📢 FED3 Publications
-- [See who's citing FED3!](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
+> - [See who's citing FED3!](https://scholar.google.com/scholar?cites=11622299719547702370&as_sdt=5,26&sciodt=0,26&hl=en)
