@@ -1,14 +1,8 @@
 # Free Feeding
 
-## Overview
-
-The Free Feeding program configures FED3 to automatically dispense pellets on a timed interval, without requiring any nose pokes. This mode allows animals to consume food freely, while FED3 logs pellet removal timestamps. 
-
-## Theory
-Unlike operant schedules such as FR1 or PR, Free Feeding removes the response–reinforcement contingency. Pellets are delivered independent of animal behavior, allowing researchers to measure natural intake without effort requirements. 
+The "Free Feeding" program configures FED3 to automatically dispense pellets on a timed interval, without requiring any nose pokes. This allows animals to consume food freely, while FED3 logs pellet removal timestamps. 
 
 ## Considerations
-- **Automatic delivery**: Pellets are dispensed at fixed intervals (5 seconds by default).  
 - **No operant requirement**: Animals do not need to poke; pellets are freely available.  
 - **Logging**: Timestamps of pellet removal are recorded on the SD card. 
 - **Hoarding**: Animals don't always immediately eat the pellets, some show hoarding behavior, take this into account when measuring food intake. Please see [Barrett et al](https://pubmed.ncbi.nlm.nih.gov/40541188/) to learn more about this.
