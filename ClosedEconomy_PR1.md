@@ -1,40 +1,17 @@
 # ClosedEconomy_PR1
 
 ## Overview 
-The first use of the progressive ratio task was published in 1961, as a means to measure the relative strength or ‘attractiveness’ of rewards (Hodos, W. (1961). Progressive Ratio as a Measure of Reward Strength. Science, 134(3483), 943–944). Since this pioneering study, over 1879 publications have adapted versions of the progressive ratio task to assess motivation for food, brain stimulation and pharmacological agents. Briefly, the task requires an animal to make increasing numbers of operant response (typically a nosepoke or a lever press) to obtain each reward; the ratio of these required responses increases progressively throughout the task. In a classical progressive ratio assay, this task would be conducted in an operant box, and the task would end if an animal failed to make any active responses within a pre-determined time (i.e. 15 or 30 minutes), at which point the task would end and the number of responses within the last successfully completed ratio is referred to as the ‘break point’, which is used as a proxy for an animal’s motivation to obtain the reward. <br>
+The first use of the progressive ratio task was published in 1961, as a means to measure the relative strength or ‘attractiveness’ of rewards (Hodos, W. (1961). Progressive Ratio as a Measure of Reward Strength. Science, 134(3483), 943–944). Since this pioneering study, thousands of publications have adapted versions of the progressive ratio task to assess motivation for food, brain stimulation and pharmacological agents. Briefly, the task requires an animal to make increasing numbers of operant responses (typically a nosepoke or a lever press) to obtain each reward; the ratio of these required responses increases progressively throughout the task. In a classical progressive ratio assay, this task would be conducted in an operant box, and the task would end if an animal failed to make any active responses within a pre-determined time (i.e. 15 or 30 minutes), at which point the task would end and the number of responses within the last successfully completed ratio is referred to as the ‘break point’, a proxy for an animal’s motivation to obtain the reward. <br>
 <br>
-The ‘closed economy’ version of the task requires that the animal live in the test environment and earn 100% of their food through the assay. Rather than the terminating the task after the pre-determined time, the ratio resets and the ratio re-initializes from the beginning. This eliminates the need for food restriction, which itself profoundly increases motivation for food rewards (Hodos, W. 1961). The closed economy version of the task gives high-dimensional data with multiple breakpoints per subject; the distribution of these breakpoints can then be compared before and after experimental manipulations to get a comprehensive picture of how reward attractiveness is affected.<br>
+The ‘closed economy’ version of the task was popularized by [Collier and colleagues](https://pubmed.ncbi.nlm.nih.gov/1548450/), and used more recently by the Rowland and Beeler labs. This versioin of the task requires that the animal live in the test environment and earn 100% of their food through operant responses. Rather than the terminating the task after the pre-determined time, the ratio resets and the ratio re-initializes from the beginning if the animal withholds responding for a preset time (often 30 minutes). This eliminates the need for food restriction, which itself profoundly increases motivation for food rewards (Hodos, W. 1961). The closed economy version of the task gives high-dimensional data with multiple breakpoints per subject; the distribution of these breakpoints can then be compared before and after experimental manipulations to get a comprehensive picture of how reward attractiveness is affected.<br>
 <br>
-## Theory. 
-Performance on the progressive ratio task is sensitive to dopamine levels in the nucleus accumbens and ventral striatum. Dopamine lesions or antagonists (such as haloperidol) consistently reduce breakpoints in the progressive ratio task, either when given systemically or when infused locally into the nucleus accumbens (Mingote et al., Eur J Neurosci. 2005). Briefly, ventral striatal dopamine plays a central role in reward-guided learning and motivation. There is consensus that striatal dopamine mediates the positive influence of potential future rewards on behavior, and that dopamine is necessary for organisms to exert effort in pursuit of positive outcomes. Thus, interfering with ventral striatal dopamine may reduce willingness of an animal to expend effort on the progressive ratio task through changing the way relative costs and benefits of the actions and reward respectively are valued, the willingness to initiate an action or the motivation to overcome the cost. <br>
-<br>
-## Considerations when setting up the task or schedule. 
-For any FED-based operant task, consider how the delivery of a pellet as well as completed ‘Active’ and ‘Inactive’ nosepokes are cued, which should be distinct and may incorporate tones, lights or vibration.  With respect to the progressive ratio task specifically, the two major variables to consider when programming a FED-based closed economy task are 1) the schedule of reinforcement and 2) the ‘time out’ delay required for the ratio reset.<br>
-<br>
+
 ## Schedule of reinforcement. 
-Progressive ratio schedules can be either arithmetic or logarithmic/exponential (Fig X), and the ratio may increment following each reward, or after a set interval of rewards. There are advantages to each model, for example the exponential schedule allows for more rapid progression through a range of reinforcer values to establish the break-point, while arithmetic or base-schedules give more measurements at each ratio requirement for more fine-grained analysis of response patterns. The schedule should be tailored to your scientific question, and readers are referred to excellent reviews on how these different schedules shape behavior on the progressive ratio task (Killeen et al., J Exp Psychol, 2009; Richardson and Roberts 1996).
-‘Time out’ delay. The ‘Time out’ delay refers to the length of time an animal must go without making a response before the reinforcement schedule resets. In the closed economy design, this is critically important, as an animal must be able to earn sufficient rewards to maintain body weight from the task. The reinforcement schedule should also be considered. For example, we have found that mice will regularly make over a hundred nose-pokes for a pellet on a geometric reinforcement schedule. However, the length of time required to complete these nose-pokes ensures that pellets are earned several minutes apart, despite intensive efforts from the mouse. In this case, requiring a 30 minute delay before ratio reset can make it impossible for mice to earn sufficient pellets from the task to maintain body weight, which can be problematic both for animal welfare, or for interpreting results from the task.
+Progressive ratio schedules can be either arithmetic or logarithmic/exponential (Fig X), and the ratio may increment following each reward, or after a set interval of rewards. The exponential schedule allows for more rapid progression through a range of reinforcer values to establish the break-point, while arithmetic or base-schedules give more measurements at each ratio requirement for more fine-grained analysis of response patterns. Readers are referred to excellent reviews on how these different schedules shape behavior on the progressive ratio task (Killeen et al., J Exp Psychol, 2009; Richardson and Roberts 1996).
 
-## Key Features
-- [ ] List key behavioral features.
-- [ ] Timeout? Reinforcement schedule? LED/tone cues?
+‘Time out’ delay. The ‘Time out’ delay refers to the length of time an animal must go without making a response before the reinforcement schedule resets. In the closed economy design, this is critically important, as an animal must be able to earn sufficient rewards to maintain body weight from the task. The reinforcement schedule should also be considered. For example, we have found that mice will regularly make over a hundred nose-pokes for a single pellet. However, the length of time required to complete these nose-pokes ensures that pellets are earned several minutes apart, despite intensive efforts from the mouse. In some schedules, requiring a 30 minute delay before ratio reset can make it impossible for mice to earn sufficient pellets from the task to maintain body weight, which can be problematic both for animal welfare, or for interpreting results from the task.
 
-## Code Highlights
-```cpp
-// Add key snippet(s) here. Example:
-fed3.run();           // Runs background updates
-fed3.Feed();          // Dispenses a pellet
-```
-
-## Usage
-1. Upload this sketch to your FED3 using Arduino IDE.
-2. Observe behavior and log file output.
-3. Modify variables as needed for your experiment.
-
-## Logging
-- Logs pellet events, poke activity, timeouts, and more depending on sketch.
-
-## Full Code
+## Code
 ```cpp
 /*
   Feeding experimentation device 3 (FED3)
