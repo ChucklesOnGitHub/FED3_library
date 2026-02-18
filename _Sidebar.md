@@ -2,7 +2,7 @@
 
 ### 🔧 Get started with FED3
 > -  [Set up your computer](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
-> -  [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/8.-Video-Tutorials)
+> -  [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/Video-Tutorials)
 
 ### 🎮 Program FED3
 > -  [Variables](https://github.com/KravitzLabDevices/FED3_library/wiki/2.-Variables)
