@@ -1,6 +1,7 @@
 ## Navigation
 
 ### 🔧 Get started with FED3
+> -  [Understand FED version differences](https://github.com/KravitzLabDevices/FED3_library/wiki/Versions)
 > -  [Set up your computer](https://github.com/KravitzLabDevices/FED3_library/wiki/Get-started)
 > -  [Video Tutorials](https://github.com/KravitzLabDevices/FED3_library/wiki/Video-Tutorials)
 
